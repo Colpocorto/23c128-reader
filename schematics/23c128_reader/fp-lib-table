@@ -1,0 +1,4 @@
+(fp_lib_table
+  (lib (name "23c128_reader")(type "KiCad")(uri "D:/home/jam/src/23c128-reader/schematics/23c128_reader.pretty")(options "")(descr ""))
+  (lib (name "arduino_micro_shield-master")(type "KiCad")(uri "D:/home/jam/src/23c128-reader/schematics/arduino_micro_shield-master.pretty")(options "")(descr ""))
+)

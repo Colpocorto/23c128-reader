@@ -47,14 +47,14 @@ void setup() {
   pinMode(12, OUTPUT);
   pinMode(13, OUTPUT);
 
-  pinMode(14, INPUT); //D0
+  pinMode(14, INPUT); //23c128 D0
   pinMode(15, INPUT);
   pinMode(16, INPUT);
   pinMode(17, INPUT);
   pinMode(18, INPUT);
   pinMode(19, INPUT);
   pinMode(20, INPUT);
-  pinMode(21, INPUT); //D7
+  pinMode(21, INPUT); //23c128 D7
 
   delay(2000);
 }
