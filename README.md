@@ -22,7 +22,7 @@ Note that other Arduino boards can be used, but some pin reassigments might be r
 ### Set up ###
 
 1. Plug both the Arduino board and the 23c128 ROM on a breadboard big enough to host both components.
-2. Use dupont wires (or your favourite system) to patch the chips according to the included schematics (included as a [KiKad](https://www.kikad.org) project and a plain PNG image). Pay attention to the datasheet of your 23128 ROM: some models require pin 27 to left unconnected (e.g. NEC D23C128 or Mitsubishi M5M12328 models). If you get inconsistent results trying to dump the ROM several times, try leaving pin 27 loose.
+2. Use dupont wires (or your favourite system) to patch the chips according to the included schematics (included as a [Kicad](https://www.kicad.org) project and a plain PNG image). Pay attention to the datasheet of your 23128 ROM: some models require pin 27 to left unconnected (e.g. NEC D23C128 or Mitsubishi M5M12328 models). If you get inconsistent results trying to dump the ROM several times, try leaving pin 27 loose.
 3. It is recommended to add a decoupling capacitor between VCC and GND on the ROM chip as shown on the schematics. If you don't have any, try using the device without the capacitor. It works most of the times.
 4. Install the Arduino IDE on your computer. You can also use any other alternative toolchain as long as you are familiar with it and it works for you.
 5. Connect the USB cable between the Arduino and your computer. Make sure it is detected as a serial port (COMx: on Windows, /dev/ttySx on Mac, Linux, or other Unix-like OS).
